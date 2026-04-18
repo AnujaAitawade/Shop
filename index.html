@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>XYZ Shoe Shop</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #222, #444);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navbar */
+nav {
+    background: #ff6f61;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+}
+
+nav .links a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav .links a:hover { color: yellow; }
+
+/* Search */
+.search-box input {
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Layout */
+main {
+    padding: 20px;
+}
+
+/* Product Grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+article {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+figure img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Price */
+mark {
+    background: #ffe066;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #e65b50;
+}
+
+/* Media Section */
+.media-box {
+    background: white;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+video {
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Aside */
+aside {
+    margin-top: 30px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>👟 XYZ Shoe Shop</h1>
+    <p>Trendy & Comfortable Footwear</p>
+</header>
+
+<nav>
+    <div class="links">
+        <a href="#">Home</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Contact</a>
+    </div>
+    <div class="search-box">
+        <input type="text" placeholder="Search shoes...">
+    </div>
+</nav>
+
+<main>
+
+<section class="products">
+
+<!-- Product 1 -->
+<article>
+    <h3>Sports Shoes</h3>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1528701800489-20be3c5c6b8c?auto=format&fit=crop&w=500&q=60">
+    </figure>
+    <p>Price: <mark>₹1999</mark></p>
+    <p>⭐ 4.5 (120 reviews)</p>
+    <p>Sizes: 6-10</p>
+    <button>Buy Now 🛒</button>
+</article>
+
+<!-- Product 2 -->
+<article>
+    <h3>Formal Shoes</h3>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=500&q=60">
+    </figure>
+    <p>Price: <mark>₹2499</mark></p>
+    <p>⭐ 4.7 (90 reviews)</p>
+    <p>Sizes: 7-10</p>
+    <button>Buy Now 🛒</button>
+</article>
+
+<!-- Product 3 -->
+<article>
+    <h3>Casual Sneakers</h3>
+    <figure>
+        <img src="https://images.unsplash.com/photo-1519744346363-d1b52c2e3e1e?auto=format&fit=crop&w=500&q=60">
+    </figure>
+    <p>Price: <mark>₹1799</mark></p>
+    <p>⭐ 4.3 (70 reviews)</p>
+    <p>Sizes: 6-9</p>
+    <button>Buy Now 🛒</button>
+</article>
+
+</section>
+
+<!-- Media Section -->
+<div class="media-box">
+    <h3>🎵 Store Music</h3>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <h3 style="margin-top:20px;">🎬 Shoe Collection</h3>
+    <div class="video-container">
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+<!-- Details -->
+<details>
+    <summary><b>Why Choose Us?</b></summary>
+    <p>✔ Quality ✔ Affordable ✔ Trendy ✔ Fast Delivery</p>
+</details>
+
+<!-- Sidebar -->
+<aside>
+    <h3>🔥 Offers</h3>
+    <p>20% OFF | Buy 2 Get 1 Free</p>
+
+    <h3>📍 Location</h3>
+    <p>Solapur, Maharashtra</p>
+
+    <h3>⏰ Timing</h3>
+    <p>10AM - 9PM (Mon-Sat)</p>
+</aside>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 XYZ Shoe Shop</p>
+</footer>
+
+</body>
+</html>
